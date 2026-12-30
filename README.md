@@ -1,4 +1,4 @@
-# Reproducing the astronomy figures
+# The astronomy figures
 
 The R scripts and original Origin artwork reproduce Figures 1–4 and Extended Data Figures 1–6 from the 53 Excel workbooks in the accompanying Source Data release. They use the reported estimates and confidence intervals directly. The workflow starts after model fitting and matching.
 
@@ -63,10 +63,6 @@ Each panel uses the first sheet of the workbook with the same identifier. For ex
 
 ## Plotting conventions
 
-- Columns ending in `_pct` contain percentages. Figure 2a–b uses rates per 100 eligible astronomer-years. Figure 2c uses percentile points. Figure 4 uses percentage points throughout.
 - Figure 1c was created in Origin. The source workbook is source data/fig1c.xlsx. The editable project is retained separately. The script uses Origin/fig1c.png, a full-resolution lossless conversion of the original TIFF. R checks the workbook and places the existing artwork. To change panel c, update the Sankey diagram in Origin, export the graph without the panel letter and replace the PNG before running the script.
-- Figures 3 and 4 include the reference year −1. The two reported post-award windows are years 1–5 and 6–10.
-- Extended Data Figure 2 derives the text annotations from the reported predictions. Extended Data Figure 3 computes violin densities and box plots from the supplied observations.
-- Long programme labels in Extended Data Figure 4 wrap across two lines. Text spacing can vary with the graphics device and available fonts.
 
 
